@@ -16,3 +16,9 @@ func TestDivide(t *testing.T) {
 		t.Fatalf("expected divide by zero to fail")
 	}
 }
+
+func TestMultiply(t *testing.T) {
+	if Multiply(7, 6) != 42 {
+		t.Fatalf("multiply failed")
+	}
+}

@@ -10,3 +10,7 @@ def divide(left: int, right: int) -> float:
 
 def unused_helper(value: int) -> int:
     return value * 2
+
+
+def multiply(left: int, right: int) -> int:
+    return left * right
