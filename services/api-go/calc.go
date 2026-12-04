@@ -10,3 +10,7 @@ func Divide(left, right int) (float64, bool) {
 	}
 	return float64(left) / float64(right), true
 }
+
+func Multiply(left, right int) int {
+	return left * right
+}

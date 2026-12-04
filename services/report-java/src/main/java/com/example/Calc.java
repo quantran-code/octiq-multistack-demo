@@ -13,4 +13,8 @@ public final class Calc {
         }
         return (double) left / right;
     }
+
+    public static int multiply(int left, int right) {
+        return left * right;
+    }
 }

@@ -1,3 +1,3 @@
-from .calc import add, divide
+from .calc import add, divide, multiply
 
-__all__ = ["add", "divide"]
+__all__ = ["add", "divide", "multiply"]
